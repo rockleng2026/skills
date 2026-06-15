@@ -1,0 +1,18 @@
+{
+  "_comment": "pdf_signature_skill.py 的示例配置文件",
+  "pdf": "paper.pdf",
+  "signature": "signature.jpg",
+  "output": "paper_signed.pdf",
+  "threshold": 140.0,
+  "falloff": 50.0,
+  "dark_cutoff": 40.0,
+  "rotate": 90,
+  "auto_crop": true,
+  "positions": [
+    {"page": 0, "x0": 220, "y0": 175, "x1": 450, "y1": 240, "_note": "第1页 被授权人签名处"},
+    {"page": 1, "x0": 380, "y0": 130, "x1": 600, "y1": 200, "_note": "第2页 授权签字代表(签字)"},
+    {"page": 5, "x0": 380, "y0": 130, "x1": 600, "y1": 200, "_note": "第6页 授权签字代表(签字)"},
+    {"page": 9, "x0": 380, "y0": 130, "x1": 600, "y1": 200, "_note": "第10页 授权签字代表(签字)"},
+    {"page": 11, "x0": 320, "y0": 350, "x1": 540, "y1": 420, "_note": "第12页 承诺方法定代表人或授权委托人签字"}
+  ]
+}
